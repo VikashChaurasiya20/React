@@ -1,16 +1,31 @@
-# React + Vite
+# React Counter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple interactive counter application built using [React](https://react.dev/) and [Vite](https://vitejs.dev/).
 
-Currently, two official plugins are available:
+## Purpose
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The primary purpose of this project is to demonstrate the fundamentals of state management in React. It serves as a practical example for understanding:
+- **React Hooks**: specifically the `useState` hook for managing component state.
+- **Event Handling**: Handling `onClick` events for user interactions.
+- **Conditional Logic**: Implementing constraints within state updates (e.g., minimum and maximum limits).
 
-## React Compiler
+## What I Did
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I implemented a functional React component that maintains a numeric counter state. 
+- Created state using `useState`.
+- Wrote functions to handle incrementing, decrementing, and resetting the value.
+- Added logic to prevent the counter from going below 0 or above 20.
+- Designed a simple UI with buttons to interact with the counter.
 
-## Expanding the ESLint configuration
+## Key Features & Advantages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Range Constraints**: The counter is smartly constrained between **0 and 20**. It will not go negative or exceed the set maximum, preventing invalid states.
+- **Reset Functionality**: Includes a dedicated button to instantly reset the counter to zero.
+- **Performance**: Built with Vite for extremely fast development and production build performance.
+- **Simplicity**: A clean, distraction-free interface to focus on the core functionality.
+
+## How to Run
+
+1. Clone the repository.
+2. Install dependencies: `npm install`
+3. Run the development server: `npm run dev`
